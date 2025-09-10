@@ -1,0 +1,1 @@
+Oli dobja nekünk (labdát), mi neki.
