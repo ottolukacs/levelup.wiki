@@ -1,3 +1,14 @@
+### Be
+
+| Személy         | Jelen idő | Múlt idő | Befejezett alak |
+|-----------------|-----------|----------|-----------------|
+| I               | am        | was      | been            |
+| You             | are       | were     | been            |
+| He/She/It       | is        | was      | been            |
+| We              | are       | were     | been            |
+| You (többes)    | are       | were     | been            |
+| They            | are       | were     | been            |
+
 ### Birtoklás
 
 _My book._
